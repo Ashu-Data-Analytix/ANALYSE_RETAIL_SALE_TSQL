@@ -24,6 +24,6 @@ This project analyzes retail sales data using SQL Server to uncover insights abo
 * Boosted Revenue Focus by highlighting best-performing categories and regions
 * Improved Operations through peak-hour and sales pattern analysis
 * Maximized Profit by revealing high-margin products and optimizing pricing
-* Enhanced Data Quality by detecting missing/blank product categories
+* Enhanced Data Quality by detecting missing/blank product categories 
 
 
