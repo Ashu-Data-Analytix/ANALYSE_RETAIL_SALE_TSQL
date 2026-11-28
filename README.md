@@ -27,4 +27,3 @@ This project analyzes retail sales data using SQL Server to uncover insights abo
 * Enhanced Data Quality by detecting missing/blank product categories
 
 
-
