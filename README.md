@@ -1,4 +1,4 @@
-# 🛒 Retail Sales Analysis 
+# 🛒Retail Sales Analysis 
 
 ## 📖 Project Overview
 This project analyzes retail sales data using SQL Server to uncover insights about customer behavior, sales trends, and product performance. The dataset includes transaction details such as sale date, customer ID, category, sale time, and total sale amount.
